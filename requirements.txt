@@ -1,0 +1,14 @@
+langchain==0.3.27
+datasets
+langchain_core
+langchain_community
+langchain_openai
+pandas
+langchain_experimental
+python-dotenv
+pdfminer.six
+streamlit
+faiss-cpu
+plotly
+folium
+streamlit_folium
